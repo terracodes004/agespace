@@ -1,0 +1,50 @@
+
+
+body{
+  margin: 40vh auto;
+  background-image: url("a.webp");
+  background-repeat: norepeat
+  justify-items: : center;
+  align-items: center;
+  font-family: impact;
+  text-align: center;
+  
+}
+h1{
+  text-align: center;
+}
+
+button{
+  padding: 5mm 1cm;
+  font-family: forte;
+  font-size:1cm;
+  border:solid 12px grey;
+  background: greenyellow;
+  transition:all;
+  transition-duration: 1s;
+}
+button:hover{
+  background: green;
+  color: white;
+}
+dialog{
+  width:75%;
+  height:75vh;
+  position:fixed;
+  top:0;
+}
+.cancel{
+  float: right;
+  border:none;
+  font-size:5mm;
+  color:white;
+  background-color: red;
+  padding: 1mm 3mm;
+}
+input{
+  padding: 3mm;
+  font-size:5mm;
+}
+p{
+  font-size: 5mm;
+}
