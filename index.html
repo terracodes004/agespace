@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="styles/style.css"/>
+  <title>Life span</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <dialog>
+    <p>
+    <button class="cancel" onclick="document.querySelector('dialog').open=false">X</button>
+    <br>
+      </p>
+    <p>
+    <input type="text" id="name" placeholder="Your name here">
+    <br>
+      </p>
+    <p>
+    <input type="number" id="age" placeholder="Your age here">
+    <br>
+      </p>
+    <button type="button" id="sub" value="Check" onclick="
+      name=document.getElementById('name').value;
+      age=document.getElementById('age').value;
+      data = cal(age);
+      document.getElementById('result').innerHTML=name+' has lived for '+data[0]+' days, '+data[1]+' hours, '+data[2]+' minutes and '+data[3]+' seconds. Wow';
+      
+      ">Check</button>
+    <p id="result">Loading ... <br><progress></progress></p>
+  </dialog>
+  <h1>
+      Check how many days, minutes a seconds you have lived.
+  </h1>
+  <button onclick="document.querySelector('dialog').open=true">Get started</button>
+  <script src="script.js"></script>
+</body>
+</html>
